@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clon Netflix</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">NETFLIX</div>
+    <nav class="menu">
+      <a href="#">Inicio</a>
+      <a href="#">Series</a>
+      <a href="#">Películas</a>
+      <a href="#">Novedades</a>
+      <a href="#">Mi lista</a>
+    </nav>
+    <div class="user-actions">
+      <a href="#">Iniciar sesión</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Keroppi y sus amigos</h1>
+      <p>Una ranita de lo más aventurera y simpática.</p>
+      <div class="buttons">
+        <button class="btn btn-primary">▶ Reproducir</button>
+        <button class="btn btn-secondary">ℹ Más información</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARRUSELES -->
+  <main>
+    <section class="carousel">
+      <h2>Tendencias</h2>
+      <div class="carousel-container">
+        <button class="carousel-btn left">&#10094;</button>
+        <div class="carousel-row">
+          <div class="card">
+            <img src="assets/mymelo.jpg" alt="My Melody y Kuromi">
+            <p class="card-title">My Melody y Kuromi</p>
+          </div>
+          <div class="card">
+            <img src="assets/pichi.jpg" alt="Pichi Pichi Pitch">
+            <p class="card-title">Pichi Pichi Pitch</p>
+          </div>
+          <div class="card">
+            <img src="assets/winx.jpg" alt="Winx">
+            <p class="card-title">Winx</p>
+          </div>
+          <div class="card">
+            <img src="assets/hamtaro.jpg" alt="Hamtaro">
+            <p class="card-title">Hamtaro</p>
+          </div>
+          <div class="card">
+            <img src="assets/totoro.jpg" alt="Totoro">
+            <p class="card-title">Mi vecino Totoro</p>
+          </div>
+        </div>
+        <button class="carousel-btn right">&#10095;</button>
+      </div>
+    </section>
+
+    <section class="carousel">
+      <h2>Mi lista</h2>
+      <div class="carousel-container">
+        <button class="carousel-btn left">&#10094;</button>
+        <div class="carousel-row">
+          <div class="card">
+            <img src="assets/hangyodon.jpg" alt="Hangyodon">
+            <p class="card-title">Hangyodon</p>
+          </div>
+          <div class="card">
+            <img src="assets/pusheen.jpg" alt="Pusheen">
+            <p class="card-title">Pusheen el gatito</p>
+          </div>
+          <div class="card">
+            <img src="assets/pretty.jpg" alt="Pretty cure">
+            <p class="card-title">Pretty cure</p>
+          </div>
+          <div class="card">
+            <img src="assets/chihiro.jpg" alt="El viaje de Chihiro">
+            <p class="card-title">El viaje de Chihiro</p>
+          </div>
+          <div class="card">
+            <img src="assets/nana.jpg" alt="Nana">
+            <p class="card-title">Nana</p>
+          </div>
+        </div>
+        <button class="carousel-btn right">&#10095;</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Clon Netflix | Hecho por Judith </p>
+    <div class="footer-links">
+      <a href="#">Privacidad</a>
+      <a href="#">Condiciones</a>
+      <a href="#">Ayuda</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
